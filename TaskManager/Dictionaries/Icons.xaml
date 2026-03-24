@@ -1,0 +1,10 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    
+    <!--New Task Icon-->
+    <PathGeometry x:Key="NewTaskIcon" Figures="M68 27C68 41.9117 52.7777 54 34 54C15.2223 54 0 41.9117 0 27C0 12.0883 15.2223 0 34 0C52.7777 0 68 12.0883 68 27Z"/>
+    <PathGeometry x:Key="SearchIcon" Figures="M31 9.5C31 14.7467 24.0604 19 15.5 19C6.93959 19 0 14.7467 0 9.5C0 4.25329 6.93959 0 15.5 0C24.0604 0 31 4.25329 31 9.5Z" />
+    <PathGeometry x:Key="SearchIcon" Figures="M37.734 28.7381L37.0013 29.335L24.0016 17.0553L24.7344 16.4585L37.734 28.7381Z" />
+</ResourceDictionary>
+    
+    

@@ -1,0 +1,49 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <!--App Accent Dark-->
+    <SolidColorBrush x:Key ="AccentDark" Color="#DC143C" />
+    <SolidColorBrush x:Key ="AccentDarkOver" Color="#FF81172C" />
+    <SolidColorBrush x:Key ="AccentDarkClick" Color="#FFF799AC" />
+    <!--Task List Background-->
+    <SolidColorBrush x:Key="TaskListBackground" Color="White" />
+    <!--Task View Background-->
+    <SolidColorBrush x:Key="WindowBackground" Color="White" />
+    <!---Task Status Background-->
+    <SolidColorBrush x:Key="TaskStatusBackground" Color="White"/>
+    <!---Default Text Color-->
+    <SolidColorBrush x:Key="DefeaultText" Color="Green"/>
+    <!--On Accent-->
+    <SolidColorBrush x:Key="OnAccent" Color="#FFFFFFFF" />
+    <!--Placeholder Text Colour-->
+    <SolidColorBrush x:Key="PlaceholderText" Color="#00CED1" />
+
+    <SolidColorBrush x:Key="Button.Complete" Color="#FF00FF" />
+    <SolidColorBrush x:Key="Button.Complete.Over" Color="#DB7093" />
+    <SolidColorBrush x:Key="Button.Click" Color="#FF6347" />
+    <SolidColorBrush x:Key="Button.Edit" Color="#9ACD32" />
+    <SolidColorBrush x:Key="Button.Edit.Over" Color="#FFD700" />
+    <SolidColorBrush x:Key="Button.Edit.Click" Color="#9ACD32" />
+    <SolidColorBrush x:Key="Button.Delete" Color="#FF0000" />
+    <SolidColorBrush x:Key="Button.Delete.Over" Color="#FF8C00" />
+    <SolidColorBrush x:Key="Button.Delete.Click" Color="#FF7F50" />
+
+
+
+    <!--Borders-->
+    <SolidColorBrush x:Key="Borders" Color="#FFFFCC" />
+
+    <!---Importance Colours-->
+    <SolidColorBrush x:Key="Importance-Low" Color="yellow" />
+    <SolidColorBrush x:Key="Importance-Med" Color="Red" />
+    <SolidColorBrush x:Key="Importance-high" Color="Blue" />
+    <SolidColorBrush x:Key="Importance-Crit" Color="Green" />
+    
+    <!--Task Progress-->
+    <SolidColorBrush x:Key="Progress-InProgress" Color="#9ACD32" />
+    <SolidColorBrush x:Key="Progress-Completed" Color="#C71585" />
+    <SolidColorBrush x:Key="Progress-NotStarted" Color="#FFA500" />
+    <SolidColorBrush x:Key="Progress-Late" Color="#ADD8E6" />
+    <SolidColorBrush x:Key="Progress-Archived" Color="#DAA520" />
+    <SolidColorBrush x:Key="Progress-Deleted" Color="#800080" />
+
+</ResourceDictionary>

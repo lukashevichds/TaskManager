@@ -1,0 +1,21 @@
+﻿<Window x:Class="TaskManager.Moscow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:TaskManager"
+        mc:Ignorable="d"
+        Title="Moscow" Height="450" Width="800">
+    <Grid>
+        <Label Content="Отель на большой Полянке" HorizontalAlignment="Left" Margin="25,95,0,0" VerticalAlignment="Top"/>
+        <Button Content="Button" HorizontalAlignment="Left" Height="33" Margin="55,126,0,0" VerticalAlignment="Top" Width="102" Click="Button_Click"/>
+        <Label Content="Отель «Метрополь»" HorizontalAlignment="Left" Margin="231,95,0,0" VerticalAlignment="Top"/>
+        <Button Content="Button" HorizontalAlignment="Left" Height="33" Margin="240,126,0,0" VerticalAlignment="Top" Width="102"/>
+        <Label Content="Radisson Royal" HorizontalAlignment="Left" Margin="400,95,0,0" VerticalAlignment="Top"/>
+        <Button Content="Button" HorizontalAlignment="Left" Height="33" Margin="400,126,0,0" VerticalAlignment="Top" Width="102"/>
+        <Image HorizontalAlignment="Left" Height="39" Margin="64,51,0,0" VerticalAlignment="Top" Width="74" Source="/565800cc5f06c869980b137d160c80614a283a21.jpeg"/>
+        <Image HorizontalAlignment="Left" Height="39" Margin="260,51,0,0" VerticalAlignment="Top" Width="74" Source="/565800cc5f06c869980b137d160c80614a283a21.jpeg"/>
+        <Image HorizontalAlignment="Left" Height="39" Margin="413,51,0,0" VerticalAlignment="Top" Width="74" Source="/565800cc5f06c869980b137d160c80614a283a21.jpeg"/>
+
+    </Grid>
+</Window>
